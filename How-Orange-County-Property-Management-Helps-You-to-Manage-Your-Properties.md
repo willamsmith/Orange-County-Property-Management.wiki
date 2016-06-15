@@ -1,5 +1,5 @@
 
-People are reluctant to hire a property management company to manage their properties. They prefer to do it themselves, often with the help of an employee. Sometimes, though you need more help than what the employee could provide.Property management companies are expensive, they charge a good amount to take care of your properties. [Orange County Property Management](http://www.goodmanmanagementteam.com/orange_county_property_management.php) is just the same.
+People are reluctant to hire a property management company to manage their properties. They prefer to do it themselves, often with the help of an employee. Sometimes, though you need more help than what the employee could provide.Property management companies are expensive, they charge a good amount to take care of your properties. [**Orange County Property Management**](http://www.goodmanmanagementteam.com/orange_county_property_management.php) is just the same.
 
 **Do you even need one?**
 First, analyze your requirements and then make a decision. As a rule of thumb, if you own more than one property then go for it. With more than one property it becomes cost effective. Also, they prove their worth in the long run. They offer a number of services and the best thing you get out of it is the peace of mind. An Orange County Property Management company should offer you this peace of mind. 
